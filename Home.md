@@ -1,4 +1,4 @@
-# ![](http://garevna.pp.ua/images/computer/photoshop-1.png) Adobe Photoshop
+# ![](https://github.com/garevna/garevna.github.io/blob/master/images/computer/photoshop-1.png?raw=true) Adobe Photoshop
 
 * [:briefcase: **Понятие растровой графики. Настройки программы**](http://garevna.pp.ua/level_2.html#ps/ps_1_01)
 * [:briefcase: **Цветовые модели. Кисти в PS**](http://garevna.pp.ua/level_2.html#ps/ps_1_02)
