@@ -5,7 +5,7 @@
 * `Интерфейс программы`
     * [`Сетка и направляющие. Привязка`](https://www.youtube.com/watch?time_continue=34&v=CDr005MaX-s)
     * [`Параметры панели 'Слои'`](https://www.youtube.com/watch?time_continue=7&v=vnEC2_Wdv_Q)
-* [`Настройки | Настройка панелей`](https://www.youtube.com/watch?time_continue=15&v=i307hBUgKXI)
+* [`Настройка панелей`](https://www.youtube.com/watch?time_continue=15&v=i307hBUgKXI)
 * `Инструменты`
     * [`Архивная кисть`](https://www.youtube.com/watch?time_continue=1&v=KgJW7x41t9g)
     * [`Архивная художественная кисть`](https://www.youtube.com/watch?time_continue=14&v=oZdAMYex0I4)
