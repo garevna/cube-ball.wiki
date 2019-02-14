@@ -75,8 +75,8 @@
 * [`Выравнивание слоев`](https://www.youtube.com/watch?time_continue=5&v=3c9RPRabXZ0)
 * [`Марионеточная деформация`](https://www.youtube.com/watch?time_continue=3&v=0ZHUEFxZaWQ)
 * [`Эффекты слоя`](https://www.youtube.com/watch?time_continue=8&v=Ao2YV9oobcQ)
-* [Создание слоя заливки](https://www.youtube.com/watch?v=Hgg6YZ0xPVE)
-* [Прозрачность и заливка](https://www.youtube.com/watch?time_continue=15&v=A8nLQyMBC6c)
+* [`Создание слоя заливки`](https://www.youtube.com/watch?v=Hgg6YZ0xPVE)
+* [`Прозрачность и заливка`](https://www.youtube.com/watch?time_continue=15&v=A8nLQyMBC6c)
 * [`Обтравочная маска`](https://www.youtube.com/watch?time_continue=7&v=WJi5rtoBmcw)
 * [`Маска обрезки`](https://www.youtube.com/watch?time_continue=4&v=bmcXeORDpvk)
 * [`Группировка слоев`](https://www.youtube.com/watch?time_continue=6&v=IYRg_NFQDTo)
@@ -112,7 +112,7 @@
 
 ***
 
-* Изображения для работы
-    * [**`1`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSRnp2bmxOWVRvQjA)
-    * [**`2`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSM3FwR3h1eVRZMTQ)
-    * [**`3`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSMW1KdFlzR09VcEU)
+###### <img src="https://github.com/garevna/garevna.github.io/blob/master/images/design.png?raw=true" width="50"/> Изображения для работы
+* [**`1`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSRnp2bmxOWVRvQjA)
+* [**`2`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSM3FwR3h1eVRZMTQ)
+* [**`3`**](https://drive.google.com/drive/folders/0BxaMB69y7fvSMW1KdFlzR09VcEU)
