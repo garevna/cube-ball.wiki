@@ -6,8 +6,9 @@
     * [`Сетка и направляющие. Привязка`](https://www.youtube.com/watch?time_continue=34&v=CDr005MaX-s)
     * [`Параметры панели 'Слои'`](https://www.youtube.com/watch?time_continue=7&v=vnEC2_Wdv_Q)
 * [`Настройки | Настройка панелей`](https://www.youtube.com/watch?time_continue=15&v=i307hBUgKXI)
-* [`Инструменты | Архивная кисть`](https://www.youtube.com/watch?time_continue=1&v=KgJW7x41t9g)
-* [`Инструменты | Архивная художественная кисть`](https://www.youtube.com/watch?time_continue=14&v=oZdAMYex0I4)
+* `Инструменты`
+    * [`Архивная кисть`](https://www.youtube.com/watch?time_continue=1&v=KgJW7x41t9g)
+    * [`Архивная художественная кисть`](https://www.youtube.com/watch?time_continue=14&v=oZdAMYex0I4)
 * [:briefcase: `Задание на дом | Создание градиента`](https://www.youtube.com/watch?time_continue=17&v=0mtASL-pvsA)
 
 ***
@@ -47,13 +48,67 @@
     * [`Загрузка. Логические операции`](https://www.youtube.com/watch?time_continue=12&v=nNTNZltAeko)
     * [`Упражнение 1. Перетягивание выделения`](https://www.youtube.com/watch?time_continue=10&v=-vNynGohtUU)
     * [`Упражнение 2. Перетягивание канала`](https://www.youtube.com/watch?time_continue=9&v=fD3iVJ7Zbb0)
+* [:briefcase: `Задание на дом`](hw-04)
 
-* [`Задание на дом`](hw-04)
-* [``]()
-* [``]()
-* [``]()
-* [``]()
-* [``]()
+***
+
+* `Создание масок`
+    * [:briefcase: `Упражнение 1`](https://www.youtube.com/watch?v=N6Pin4AVZ9U)
+    * [:briefcase: `Упражнение 2`](https://www.youtube.com/watch?time_continue=7&v=zRpIRW1A1oU)
+    * [:briefcase: `Упражнение 3`](https://www.youtube.com/watch?time_continue=9&v=3PwMfm_1CYc)
+    * [:briefcase: `Упражнение 4`](https://www.youtube.com/watch?time_continue=5&v=2SQEGrM3rg8)
+    * [:briefcase: `Упражнение 5`](https://www.youtube.com/watch?time_continue=5&v=JdsNzQ_t42s)
+    * [:briefcase: `Упражнение 6`](https://www.youtube.com/watch?time_continue=23&v=ZuOEFGGyOfU)
+    * [:briefcase: `Упражнение 7`](https://www.youtube.com/watch?time_continue=2&v=sMWrtscELdY)
+* [:briefcase: `Лабораторная работа`](lab-05)
+
+***
+
+###### Работа со слоями
+
+* `Удаление фона`
+    * [`Фоновый ластик`](https://www.youtube.com/watch?v=gw8_qZqlRW0)
+    * [`Волшебный ластик`](https://www.youtube.com/watch?time_continue=44&v=iDBwoO635hE)
+    * [`Обработка краев`](https://www.youtube.com/watch?time_continue=14&v=QROj_kHuOzg)
+    * [`Убрать кайму`](https://www.youtube.com/watch?time_continue=18&v=7dIlgNJVeXg)
+* [`Блокировка слоя`](https://www.youtube.com/watch?time_continue=8&v=InID3PZRdLo)
+* [`Выравнивание слоев`](https://www.youtube.com/watch?time_continue=5&v=3c9RPRabXZ0)
+* [`Марионеточная деформация`](https://www.youtube.com/watch?time_continue=3&v=0ZHUEFxZaWQ)
+* [`Эффекты слоя`](https://www.youtube.com/watch?time_continue=8&v=Ao2YV9oobcQ)
+* [Создание слоя заливки](https://www.youtube.com/watch?v=Hgg6YZ0xPVE)
+* [Прозрачность и заливка](https://www.youtube.com/watch?time_continue=15&v=A8nLQyMBC6c)
+* [`Обтравочная маска`](https://www.youtube.com/watch?time_continue=7&v=WJi5rtoBmcw)
+* [`Маска обрезки`](https://www.youtube.com/watch?time_continue=4&v=bmcXeORDpvk)
+* [`Группировка слоев`](https://www.youtube.com/watch?time_continue=6&v=IYRg_NFQDTo)
+* `Режимы цветовой смеси`
+    * [`Смешение чистых оттенков`](https://www.youtube.com/watch?time_continue=8&v=2nrX28iSDIM)
+    * [`Смешение темных оттенков`](https://www.youtube.com/watch?time_continue=5&v=LPwebP0la4o)
+    * [`Полноцветные изображения`](https://www.youtube.com/watch?time_continue=6&v=AMYk5b6wdP4)
+
+***
+
+###### Маски
+
+* `Создание растровых масок`
+    * [`С помощью выделения`](https://www.youtube.com/watch?time_continue=9&v=du6J3a6qv_k)
+    * [`С помощью градиента`](https://www.youtube.com/watch?time_continue=8&v=rm6ALIOXDdg)
+    * [`С помощью лассо`](https://www.youtube.com/watch?time_continue=14&v=ljL7lTS5Kfg)
+    * [`Использование цветовых каналов`](https://www.youtube.com/watch?time_continue=28&v=ZO1v0HsijD0)
+    * [`Вычисления`](https://www.youtube.com/watch?time_continue=6&v=rhGJ2r8zAjQ)
+* [:briefcase: `Задание на дом`](hw-07)
+
+***
+
+* [`Слой "Текст"`](https://docs.google.com/presentation/d/17E8_9-IM67blwkKgZ5eMELuY8vTloKlPD2xn1dA2rfM/pub?start=true&loop=true&delayms=60000&slide=id.p4)
+* [:briefcase: `Задание на дом`](https://docs.google.com/presentation/d/1i-DoMo_fJHN57_65cJGLzeGK7_1OMbcrp0qOlBJ3rKQ/pub?start=true&loop=true&delayms=60000&slide=id.p3)
+* [`Заливка и непрозрачность`](fill-and-opacity)
+
+***
+
+
+* [`Векторные инструменты Photoshop`](https://docs.google.com/presentation/d/1rDpHVhS3eS1hXBVY5qOm3VIhVTEf9bHtlG54f7wUt4k/pub?start=true&loop=true&delayms=60000&slide=id.p3)
+* [:briefcase: `Упражнения`](https://docs.google.com/presentation/d/1LPij0eq12pRXsFXsKeLkKGGn-zfFTkQ0tmLotqUaUtY/pub?start=true&loop=true&delayms=60000&slide=id.p3)
+* [:briefcase: `Задание на дом`](https://docs.google.com/presentation/d/1i-DoMo_fJHN57_65cJGLzeGK7_1OMbcrp0qOlBJ3rKQ/pub?start=true&loop=true&delayms=60000&slide=id.p3)
 
 ***
 
