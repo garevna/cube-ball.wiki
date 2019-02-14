@@ -9,7 +9,7 @@
 * `Инструменты`
     * [`Архивная кисть`](https://www.youtube.com/watch?time_continue=1&v=KgJW7x41t9g)
     * [`Архивная художественная кисть`](https://www.youtube.com/watch?time_continue=14&v=oZdAMYex0I4)
-* [:briefcase: `Задание на дом | Создание градиента`](https://www.youtube.com/watch?time_continue=17&v=0mtASL-pvsA)
+* [:briefcase: `Задание на дом`](https://www.youtube.com/watch?time_continue=17&v=0mtASL-pvsA)
 
 ***
 
