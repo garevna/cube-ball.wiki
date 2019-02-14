@@ -1,6 +1,4 @@
-# Adobe Photoshop
-
-![](http://garevna.pp.ua/images/computer/photoshop-1.png)
+# ![](http://garevna.pp.ua/images/computer/photoshop-1.png) Adobe Photoshop
 
 * [:briefcase: **Понятие растровой графики. Настройки программы**](http://garevna.pp.ua/level_2.html#ps/ps_1_01)
 * [:briefcase: **Цветовые модели. Кисти в PS**](http://garevna.pp.ua/level_2.html#ps/ps_1_02)
@@ -16,6 +14,20 @@
 
 ***
 
-# Illustrator
+# ![](https://github.com/garevna/garevna.github.io/blob/master/images/computer/ai-1.png?raw=true) Adobe Illustrator
 
-* [:briefcase: **Понятие dtrnjhyjрастровой графики. Настройки программы**](http://garevna.pp.ua/level_2.html#ai/ai_1_01)
+* [:briefcase: **Введение. Настройки программы**](http://garevna.pp.ua/level_2.html#ai/ai_1_01)
+* [:briefcase: **Линейки и направляющие. Сетка. Трансформация**](http://garevna.pp.ua/level_2.html#ai/ai_1_02)
+* [:briefcase: **Обработка контуров**](http://garevna.pp.ua/level_2.html#ai/ai_1_03)
+* [:briefcase: **Создание контуров**](http://garevna.pp.ua/level_2.html#ai/ai_1_04)
+* [:briefcase: **Точки и сегменты контуров**](http://garevna.pp.ua/level_2.html#ai/ai_1_05)
+* [:briefcase: **Заливки и кисти**](http://garevna.pp.ua/level_2.html#ai/ai_1_07)
+* [:briefcase: **Работа с текстом**](http://garevna.pp.ua/level_2.html#ai/ai_2_01)
+* [:briefcase: **Контуры. Обводки**](http://garevna.pp.ua/level_2.html#ai/ai_2_02)
+* [:briefcase: **Создание кистей**](http://garevna.pp.ua/level_2.html#ai/ai_2_03)
+* [:briefcase: **Символы**](http://garevna.pp.ua/level_2.html#ai/ai_2_04)
+* [:briefcase: **Маски прозрачности**](http://garevna.pp.ua/level_2.html#ai/ai_2_05)
+* [:briefcase: **Растровые эффекты**](http://garevna.pp.ua/level_2.html#ai/ai_2_06)
+* [:briefcase: **3D**](http://garevna.pp.ua/level_2.html#ai/ai_2_07)
+* [:briefcase: **Палитра стилей графики**](http://garevna.pp.ua/level_2.html#ai/ai_2_08)
+* [:briefcase: **Трассировка изображений**](http://garevna.pp.ua/level_2.html#ai/ai_2_09)
