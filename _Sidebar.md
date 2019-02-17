@@ -1,5 +1,6 @@
 <img src="https://github.com/garevna/garevna.github.io/blob/master/images/computer/photoshop-1.png?raw=true" width="40"/>
 
+####  [`Лекция 1`](https://docs.google.com/presentation/d/1-FIFVuTrifXz3kbwhmhzkN7uulT04ty75L_nIBO3A-g/edit#slide=id.p)
 * [`Панель навигации. Масштаб отображения документа`](https://www.youtube.com/watch?v=zb9NqpoIjj8)
 * [`Растровые изображения. Пиксели`](https://www.youtube.com/watch?time_continue=4&v=ZRw2SYrEmCE)
 * `Интерфейс программы`
