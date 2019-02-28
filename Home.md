@@ -1,4 +1,6 @@
-# ![](https://github.com/garevna/garevna.github.io/blob/master/images/computer/photoshop-1.png?raw=true) Adobe Photoshop
+# 
+
+<img src="https://github.com/garevna/garevna.github.io/blob/master/images/computer/photoshop-1.png?raw=true" height="40" title="Adobe Photoshop"/>
 
 * [Введение. Adobe PS](https://docs.google.com/presentation/d/1-FIFVuTrifXz3kbwhmhzkN7uulT04ty75L_nIBO3A-g/edit#slide=id.p)
 * [Cлои и приемы работы со слоями. Маска](https://docs.google.com/presentation/d/10_xfkZQ_zcw3MRHNQTVpr8bxMXzXYKAmFCCRczIxV_k/edit#slide=id.p)
@@ -33,9 +35,16 @@
 
 * [UX. Архитектура](https://docs.google.com/presentation/d/10ypnsWR99c9Lq1UuUdqqKDsxbAG5gv8WCKAbrWIyVtQ/edit#slide=id.p3)
 * [UX/UI Designer](https://docs.google.com/presentation/d/1vyI9K_sVRCB2xgMvTCfR0lTVW8ZULvX-ICE7GnWOMfs/edit#slide=id.g32d87aca5f_0_53)
-* []()
-* []()
-* []()
+* [Чеклист юзабилити ИМ](https://docs.google.com/presentation/d/14fUyJ_DnCCQuYKv5MQY0lWefujK7G_0eElVgRjrzzmw/edit#slide=id.p)
+* [Карточка товара](https://docs.google.com/presentation/d/1Ua5t2DTQWrGDYJQifrsULVlJriHuIhyuZBdB5E4_ckg/edit#slide=id.p1)
+* [Категории и фильтры ИМ](https://docs.google.com/presentation/d/1t_3BsZOkZrp5uXNnR0mLaVoa4yOiGlEEMgM0Iy23bVk/edit#slide=id.p1)
+* [Stepper оформление заказа](https://docs.google.com/presentation/d/154Ng24NSL_C4qXVtenj6x0jwevK9Jqbxx5g9h8yiaQM/edit#slide=id.p)
+* [Внутренние и дополнительные страницы](https://docs.google.com/presentation/d/1W9qWUZJ7oZ92i0O0qqhKIsLVs7CP7VrAroxQDLhfx9M/edit#slide=id.p1)
+* [Часто используемые модули в Ecommerce](https://docs.google.com/presentation/d/1zc3yJR8uY1-oH0rw7NUi9i1OfkUtKyWbk2MKPLiJ1_4/edit#slide=id.g155f53cfb2_0_0)
+* [Email template](https://docs.google.com/presentation/d/13Pq9wrOhHPoXCEMTwIuLQ0sYdkg-G4AVKOjgocdYQ4o/edit#slide=id.p1)
+* [Популярные фреймворки для интернет-магазинов](https://docs.google.com/presentation/d/1_VsHgo1cN2IIcCQWK4qDMXCqrHzuCWD6uLi04ize9X0/edit#slide=id.g155f53cfb2_0_0)
 
 ***
 
+* []()
+* []()
