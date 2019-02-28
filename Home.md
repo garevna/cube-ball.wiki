@@ -1,6 +1,4 @@
-# 
-
-<img src="https://github.com/garevna/garevna.github.io/blob/master/images/computer/photoshop-1.png?raw=true" height="40" title="Adobe Photoshop"/>
+# Web design
 
 * [Введение. Adobe PS](https://docs.google.com/presentation/d/1-FIFVuTrifXz3kbwhmhzkN7uulT04ty75L_nIBO3A-g/edit#slide=id.p)
 * [Cлои и приемы работы со слоями. Маска](https://docs.google.com/presentation/d/10_xfkZQ_zcw3MRHNQTVpr8bxMXzXYKAmFCCRczIxV_k/edit#slide=id.p)
@@ -46,5 +44,6 @@
 
 ***
 
-* []()
-* []()
+* [Презентация работ](https://docs.google.com/presentation/d/1y9-qCeJCEimawCCHiOzcxn5lHsGpAG5Fip_1qQyzr28/edit#slide=id.p)
+* [Подготовка портфолио. Селф-промоушен](https://docs.google.com/presentation/d/1mnSx6oEvb1OaJFf4xS1xrbEwb3mo6wEbDdjKhoOAbs4/edit#slide=id.g155f53cfb2_0_0)
+
